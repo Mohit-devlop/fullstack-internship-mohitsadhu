@@ -17,3 +17,19 @@ completed during my Full Stack Developer Internship.
 ## Task 1
 
 Git and GitHub Setup.
+
+## Skills and Tools
+
+- Git
+- GitHub
+- Visual Studio Code
+- HTML
+- CSS
+- JavaScript
+
+## Internship Goals
+
+- Learn Full Stack Development.
+- Build real-world web applications.
+- Collaborate with team members.
+- Improve development and problem-solving skills.
