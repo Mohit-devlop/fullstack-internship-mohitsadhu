@@ -697,3 +697,73 @@ footer a {
         padding: 18px;
     }
 }
+
+
+/* ==========================================
+   15. MOBILE FRIENDLY IMPROVEMENTS
+========================================== */
+
+/* Grid cards screen ni bahar na jaay */
+.about-content > *,
+.skills-grid > *,
+.projects-grid > *,
+.achievements-grid > *,
+.contact-container > * {
+    min-width: 0;
+}
+
+/* Nana tablet par contact ek column ma */
+@media screen and (max-width: 768px) {
+    .contact-container,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 599px) {
+
+    /* Menu: ek line ma, swipe thay, upar chontelu rahe */
+    nav {
+        position: sticky;
+        top: 0;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: center;
+        overflow-x: auto;
+        padding: 8px 12px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    nav a {
+        flex: 0 0 auto;
+        width: auto;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        padding: 8px 14px;
+        white-space: nowrap;
+    }
+
+    section {
+        scroll-margin-top: 60px;
+    }
+
+    .btn {
+        text-align: center;
+    }
+
+    footer a {
+        padding: 10px 16px;
+    }
+}
+
+/* Touch screen par card hover ma upar na khase */
+@media (hover: none) {
+    .skill-card:hover,
+    .project-card:hover,
+    .achievement-card:hover,
+    .primary-btn:hover {
+        transform: none;
+    }
+}
